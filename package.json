@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/KOKO11000/test-week-7-stock-trading-app#readme",
   "dependencies": {
-    "analiza-sync": "^1.0.1"
+    "analiza-sync": "^1.0.1",
+    "nanoid": "^5.1.6"
   }
 }

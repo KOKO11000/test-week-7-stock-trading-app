@@ -1,33 +1,5 @@
 import  input  from "analiza-sync"
-export function menu() { 
-    let flag = true
-    while (flag) {
-        let menu = input(`Welcom to stocks market:
-        1. search stock by id or name.
-        2. show all stocks above or below your price:
-        3. Buy or Sell a stock.
-        4. Exit
-        : `)
-    
-    switch (menu) {
-        case "1":
-            console.log("search stock by id or name:"); 
-            break;
-        case "2" :
-            console.log("show all stocks above or below your price:");            
-            break;
-        case "3":
-            console.log("Buy or Sell a stock");            
-            break;
-        case "4":
-            flag = false
-            break;    
-        default:
-            console.log("worng answer ");
-            menu
-            break;
-    }}
-}
+import func from "./exports.js"
 
 export function askForBuyOrSell() {
     let flag = true
@@ -41,6 +13,7 @@ export function askForBuyOrSell() {
             switch (askUser) {
                 case "1":
                     console.log("A buy stock.");
+                                    
                     break;
                 case "2":
                     console.log("A sell stock.");
@@ -57,6 +30,12 @@ export function askForBuyOrSell() {
     }
 };
 
+
+export function buyStock() {
+    
+}
+
+
 export function askHowSearch() {
     let flag = true
     while (flag) {
@@ -67,10 +46,12 @@ export function askHowSearch() {
             : `)
         switch (askUser) {
             case "1":
-                console.log("search by stock id.");                
+                console.log("search by stock id.");  
+                console.table(func.searchStock(input("Enter ID: ")))              
                 break;
             case "2":
-                console.log("search by stock name.");                
+                console.log("search by stock name.");    
+                console.table(func.searchStock(input("Enter stock name: ")))           
                 break;
             case "3":
                 console.log("Exit...");  

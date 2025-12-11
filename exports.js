@@ -1,10 +1,13 @@
-import DB from "./DB.js";
-import { menu,askForBuyOrSell,askHowSearch } from "./menu.js";
+import stockMarket from "./data.js";
+import {askForBuyOrSell,askHowSearch } from "./menu.js";
+import { filterStocksByPrice } from "./filterFunc.js";
+import { searchStock } from "./serachFunc.js";
 
-export default func = {
-    DB,
-    menu,
+export default {
+    stockMarket,
     askForBuyOrSell,
     askHowSearch,
+    filterStocksByPrice,
+    searchStock
     
 }
